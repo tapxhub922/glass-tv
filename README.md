@@ -108,7 +108,8 @@ the launcher offline, make a theme folder with a `config.json` like this and pus
 }
 ```
 
-All keys are listed in [themes/README.md](themes/README.md). With `"places": false`, the launcher never goes
+All keys are listed in [themes/README.md](themes/README.md). With `"places": 
+false`, the launcher never goes
 online.
 
 ## Credits and licence
